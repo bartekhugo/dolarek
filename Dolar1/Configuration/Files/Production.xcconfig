@@ -1,0 +1,13 @@
+//
+//  Production.xcconfig
+//  Dolar1
+//
+//  Created by Bartek Hugo on 13/6/26.
+//
+
+// Configuration settings file format documentation can be found at:
+// https://developer.apple.com/documentation/xcode/adding-a-build-configuration-file-to-your-project
+
+
+TICKERS_API_URL_SCHEME = https
+TICKERS_API_URL = api.dolarapp.dev/v1

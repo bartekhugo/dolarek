@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>TICKERS_API_URL_SCHEME</key>
+	<string>$(TICKERS_API_URL_SCHEME)</string>
+	<key>TICKERS_API_URL</key>
+	<string>$(TICKERS_API_URL)</string>
+	<key>UIAppFonts</key>
+	<array>
+		<string>MessinaSans-CondensedBlack.ttf</string>
+		<string>MessinaSans-CondensedBold.ttf</string>
+		<string>MessinaSans-CondensedLight.ttf</string>
+		<string>MessinaSans-CondensedRegular.ttf</string>
+	</array>
+</dict>
+</plist>
